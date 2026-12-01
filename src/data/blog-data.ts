@@ -6,7 +6,7 @@ export const BlogData: BlogDataFormat[] = [
         articleId: 1,
         articleTitle: 'Understanding Angular Signals: A Modern Approach to Reactivity',
         articleDesc: 'Explore how Angular Signals simplify state management and help developers build reactive and maintainable applications.',
-        thumbImg: 'https://basilmathewp10.github.io/AngularTraining/public/images/profile.jpg',
+        thumbImg: 'https://github.com/basilmathewp10/AngularTraining/tree/02d70feec5d3f5df3b3d9b04757d89be34b2fefd/public/images/profile.jpg',
         pubDate: '2026-11-20',
         category: 'Angular',
         articleContent: [
@@ -51,7 +51,7 @@ export const BlogData: BlogDataFormat[] = [
         articleId: 2,
         articleTitle: 'Building an AI-Powered Clinical Documentation System',
         articleDesc: 'Speech recognition, speaker diarization and language models can transform doctor-patient conversations into structured clinical notes.',
-        thumbImg: 'https://basilmathewp10.github.io/AngularTraining/public/images/clinic-logo.png',
+        thumbImg: 'https://github.com/basilmathewp10/AngularTraining/tree/02d70feec5d3f5df3b3d9b04757d89be34b2fefd/public/images/clinic-logo.png',
         pubDate: '2026-11-15',
         category: 'Artificial Intelligence',
         articleContent: [
@@ -111,7 +111,7 @@ export const BlogData: BlogDataFormat[] = [
         articleId: 3,
         articleTitle: 'Git and GitHub: A Practical Workflow for Developers',
         articleDesc: 'Learn the fundamentals of version control, commits, branches and remote repositories through a practical developer workflow.',
-        thumbImg: 'https://basilmathewp10.github.io/AngularTraining/public/images/git-github-logo.png',
+        thumbImg: 'https://github.com/basilmathewp10/AngularTraining/tree/02d70feec5d3f5df3b3d9b04757d89be34b2fefd/public/imagesgit-github-logo.png',
         pubDate: '2026-11-10',
         category: 'Software Development',
         articleContent: [
@@ -163,7 +163,7 @@ export const BlogData: BlogDataFormat[] = [
         articleId: 4,
         articleTitle: 'My Journey from JavaScript to Angular Development',
         articleDesc: 'A look at my learning journey through HTML, CSS, JavaScript and TypeScript before moving into Angular application development.',
-        thumbImg: 'https://basilmathewp10.github.io/AngularTraining/public/images/3rd-angular-logo.webp',
+        thumbImg: 'https://github.com/basilmathewp10/AngularTraining/tree/02d70feec5d3f5df3b3d9b04757d89be34b2fefd/public/images/3rd-angular-logo.webp',
         pubDate: '2026-11-05',
         category: 'Web Development',
         articleContent: [
